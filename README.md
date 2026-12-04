@@ -3,9 +3,9 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 
 <!-- AILEETHUB:START -->
 
-**90 problems solved**
+**91 problems solved**
 
-![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 59  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 27  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 4
+![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 60  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 27  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 4
 
 | # | Problem | Difficulty | Topic | Language |
 | --- | --- | --- | --- | --- |
@@ -99,5 +99,6 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 | 3727 | [Maximum Alternating Sum of Squares](Greedy/3727-maximum-alternating-sum-of-squares/) | Medium | Greedy | Java |
 | 3870 | [Count Commas in Range](Math/3870-count-commas-in-range/) | Easy | Math | java |
 | 3875 | [Construct Uniform Parity Array I](Math/3875-construct-uniform-parity-array-i/) | Easy | Math | java |
+| 3884 | [First Matching Character From Both Ends](Two%20Pointers/3884-first-matching-character-from-both-ends/) | Easy | Two Pointers | Java |
 
 <!-- AILEETHUB:END -->
