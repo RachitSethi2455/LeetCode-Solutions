@@ -3,9 +3,9 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 
 <!-- AILEETHUB:START -->
 
-**93 problems solved**
+**94 problems solved**
 
-![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 60  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 29  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 4
+![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 61  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 29  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 4
 
 | # | Problem | Difficulty | Topic | Language |
 | --- | --- | --- | --- | --- |
@@ -88,6 +88,7 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 | 1768 | [Merge Strings Alternately](Two%20Pointers/1768-merge-strings-alternately/) | Easy | Two Pointers | java |
 | 1929 | [Concatenation of Array](Simulation/1929-concatenation-of-array/) | Easy | Simulation | java |
 | 1934 | [Confirmation Rate](Database/1934-confirmation-rate/) | Medium | Database | mysql |
+| 1978 | [Employees Whose Manager Left the Company](Database/1978-employees-whose-manager-left-the-company/) | Easy | Database | MySQL |
 | 2089 | [Find Target Indices After Sorting Array](Binary%20Search/2089-find-target-indices-after-sorting-array/) | Easy | Binary Search | Java |
 | 2124 | [Check if All A's Appears Before All B's](String/2124-check-if-all-as-appears-before-all-bs/) | Easy | String | Java |
 | 2409 | [Count Days Spent Together](Math/2409-count-days-spent-together/) | Easy | Math | Java |
