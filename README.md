@@ -65,7 +65,7 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 | 570 | [Managers with at Least 5 Direct Reports](Database/0570-managers-with-at-least-5-direct-reports/) | Medium | Database | mysql |
 | 575 | [Distribute Candies](Hash%20Table/0575-distribute-candies/) | Easy | Hash Table | java |
 | 584 | [Find Customer Referee](Database/0584-find-customer-referee/) | Easy | Database | mysql |
-| 595 | [Big Countries](Database/0595-big-countries/) | Easy | Database | mysql |
+| 595 | [Big Countries](Database/0595-big-countries/) | Easy | Database | MySQL |
 | 596 | [Classes With at Least 5 Students](Database/0596-classes-with-at-least-5-students/) | Easy | Database | mysql |
 | 605 | [Can Place Flowers](Greedy/0605-can-place-flowers/) | Easy | Greedy | java |
 | 620 | [Not Boring Movies](Database/0620-not-boring-movies/) | Easy | Database | mysql |
