@@ -3,9 +3,9 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 
 <!-- AILEETHUB:START -->
 
-**92 problems solved**
+**93 problems solved**
 
-![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 60  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 28  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 4
+![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 60  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 29  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 4
 
 | # | Problem | Difficulty | Topic | Language |
 | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 | 169 | [Majority Element](Divide%20and%20Conquer/0169-majority-element/) | Easy | Divide and Conquer | java |
 | 175 | [Combine Two Tables](Database/0175-combine-two-tables/) | Easy | Database | mysql |
 | 176 | [Second Highest Salary](Database/0176-second-highest-salary/) | Medium | Database | MySQL |
+| 177 | [Nth Highest Salary](Database/0177-nth-highest-salary/) | Medium | Database | MySQL |
 | 181 | [Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/) | Easy | Database | mysql |
 | 182 | [Duplicate Emails](Database/0182-duplicate-emails/) | Easy | Database | mysql |
 | 183 | [Customers Who Never Order](Database/0183-customers-who-never-order/) | Easy | Database | mysql |
