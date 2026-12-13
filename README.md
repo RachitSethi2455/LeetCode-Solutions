@@ -49,7 +49,7 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 | 176 | [Second Highest Salary](Database/0176-second-highest-salary/) | Medium | Database | MySQL |
 | 177 | [Nth Highest Salary](Database/0177-nth-highest-salary/) | Medium | Database | MySQL |
 | 181 | [Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/) | Easy | Database | mysql |
-| 182 | [Duplicate Emails](Database/0182-duplicate-emails/) | Easy | Database | mysql |
+| 182 | [Duplicate Emails](Database/0182-duplicate-emails/) | Easy | Database | MySQL |
 | 183 | [Customers Who Never Order](Database/0183-customers-who-never-order/) | Easy | Database | mysql |
 | 196 | [Delete Duplicate Emails](Database/0196-delete-duplicate-emails/) | Easy | Database | MySQL |
 | 197 | [Rising Temperature](Database/0197-rising-temperature/) | Easy | Database | mysql |
