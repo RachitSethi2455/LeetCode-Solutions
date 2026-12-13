@@ -49,7 +49,7 @@ LeetCode solutions organised by DSA topic, with AI explanations (AILeetHub)
 | 181 | [Employees Earning More Than Their Managers](Database/0181-employees-earning-more-than-their-managers/) | Easy | Database | mysql |
 | 182 | [Duplicate Emails](Database/0182-duplicate-emails/) | Easy | Database | mysql |
 | 183 | [Customers Who Never Order](Database/0183-customers-who-never-order/) | Easy | Database | mysql |
-| 196 | [Delete Duplicate Emails](Database/0196-delete-duplicate-emails/) | Easy | Database | mysql |
+| 196 | [Delete Duplicate Emails](Database/0196-delete-duplicate-emails/) | Easy | Database | MySQL |
 | 197 | [Rising Temperature](Database/0197-rising-temperature/) | Easy | Database | mysql |
 | 215 | [Kth Largest Element in an Array](Divide%20and%20Conquer/0215-kth-largest-element-in-an-array/) | Medium | Divide and Conquer | Java |
 | 217 | [Contains Duplicate](Sorting/0217-contains-duplicate/) | Easy | Sorting | java |
